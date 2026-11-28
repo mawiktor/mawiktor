@@ -115,6 +115,8 @@ function applyChanges() {
   offerNote.dataset.oneLine = 'Oferta – dopisek';
 
   // ---------- Widok 7: Pytania i odpowiedzi ----------
+  setText('#pytania details p', 'Nie. To wstępna ocena, nie decyzja. O przyznaniu dofinansowania decyduje operator projektu. Spełnienie kryteriów nie gwarantuje miejsca. Liczy się też termin złożenia wniosku.',
+    `Nie. To wstępna ocena, nie decyzja. O${NB}przyznaniu dofinansowania decyduje operator projektu. Spełnienie kryteriów nie gwarantuje dotacji. Liczy się też termin złożenia wniosku.`);
   document.querySelectorAll('#pytania details').forEach((d, i) => {
     d.open = true;                                              // pokaż wszystkie odpowiedzi
     const p = d.querySelector('div > p');
@@ -123,6 +125,8 @@ function applyChanges() {
   });
 
   // ---------- Widok 8: zakończenie ----------
+  setText('#final-title', 'Proszę sprawdzić, które projekty mogą pasować',
+    'Sprawdź, które projekty mogą do Ciebie pasować');
   const finalRow = document.querySelector('#final-title').closest('div.grid');
   addCss(`
     #final-cta-row { grid-template-columns: minmax(0, 1fr) !important; justify-items: start; }
