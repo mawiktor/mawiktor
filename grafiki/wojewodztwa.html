@@ -1,0 +1,17 @@
+<!DOCTYPE html><html lang="pl"><head><meta charset="utf-8">
+<style>
+body{margin:0;background:#eef4fb;font-family:Inter,"Segoe UI",Arial,sans-serif;color:#1b2333}
+.wrap{padding:12px 47px 70px;width:1390px}
+h2{font-size:25px;font-weight:700;margin:0 0 14px;letter-spacing:-.2px}
+p{font-size:20px;color:#5a6472;margin:0 0 33px}
+.grid{display:grid;grid-template-columns:repeat(4,336px);gap:16px 16px}
+.c{background:#fff;border:1px solid #dfe5ee;border-radius:14px;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 20px;font-size:21px;font-weight:600}
+.c span:last-child{color:#c4541a;font-size:24px}
+</style></head><body><div class="wrap">
+<h2>Szkolenia unijne i krajowe w Twoim województwie</h2>
+<p>Zobacz, ile projektów i naborów jest w Twoim województwie, i przejdź do pytań.</p>
+<div class="grid" id="g"></div></div>
+<script>
+["dolnośląskie","kujawsko-pomorskie","lubelskie","lubuskie","łódzkie","małopolskie","mazowieckie","opolskie","podkarpackie","podlaskie","pomorskie","śląskie","świętokrzyskie","warmińsko-mazurskie","wielkopolskie","zachodniopomorskie"]
+.forEach(w=>g.insertAdjacentHTML("beforeend",`<div class="c"><span>${w}</span><span>→</span></div>`));
+</script></body></html>
